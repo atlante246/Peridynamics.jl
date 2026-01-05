@@ -1,0 +1,28 @@
+# Manifest.toml files
+Manifest.toml
+
+# Codecov files
+*.jl.*.cov
+*.jl.cov
+*.jl.mem
+
+# generated docs
+/docs/build/
+/docs/src/generated/
+
+# Simulation results
+/results/
+/examples/results/
+*.log
+*.vtu
+*.pvtu
+
+# local debugging
+/scripts/
+
+# OS generated files
+*.DS_Store
+*.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
